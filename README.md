@@ -191,7 +191,7 @@ findings, and a video walkthrough explaining the analysis and results.
 
 ### Video Presentation
 
-[Watch the capstone walkthrough](PASTE_YOUR_VIDEO_LINK_HERE)
+[Watch the capstone walkthrough](https://yearuptemp-my.sharepoint.com/:v:/g/personal/abendanoune_my_yearupunited_org/IQD1DRuMyvP-QL4OMHN4leoqAUjgCajEIaoCfOzL8Fz7kpc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=MbLt5G)
 
 ------------------------------------------------------------------------
 
